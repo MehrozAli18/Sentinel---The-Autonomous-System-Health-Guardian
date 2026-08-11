@@ -1,0 +1,5 @@
+crewai==1.15.1
+langgraph==1.2.8
+langchain-anthropic==1.4.8
+mcp==1.26.0
+python-dotenv==1.2.2
